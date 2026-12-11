@@ -1,0 +1,58 @@
+body {
+  background-color: black;
+  color: white;
+}
+
+input {
+  width: 40px;
+  margin: 10px;
+}
+
+button {
+  margin: 10px;
+}
+
+.timer {
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.wrapper {
+  height: 420px;
+  width: 420px;
+  background-color: #222;
+  margin: 0 auto;
+}
+
+.fourth {
+  height: 200px;
+  width: 200px;
+  background-color: #ee6363;
+  display: inline-block;
+  padding: 4px;
+}
+
+.fourth.top-left {
+  border-top-left-radius: 100%;
+}
+
+.fourth.top-right {
+  border-top-right-radius: 100%;
+}
+
+.fourth.bottom-left {
+  border-bottom-left-radius: 100%;
+}
+
+.fourth.bottom-right {
+  border-bottom-right-radius: 100%;
+}
+
+.fourth.ukryte {
+  visibility: hidden;
+}
+
+.fourth.pokaz {
+  visibility: visible;
+}
+/*# sourceMappingURL=style.css.map */
